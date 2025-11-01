@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Itinerary Planner</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Travel Itinerary Planner & Optimizer</h1>
+    <form action="/generate" method="POST">
+      <textarea name="prompt" rows="5" placeholder="Describe your trip..."></textarea>
+      <button type="submit">Generate Plan</button>
+    </form>
+  </div>
+</body>
+</html>

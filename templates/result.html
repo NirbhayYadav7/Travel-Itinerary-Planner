@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Itinerary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧭 Your Travel Itinerary</h1>
+    <pre>{{ itinerary }}</pre>
+    <a href="{{ url_for('download', pdf_name=pdf_name) }}" class="download-btn">Download PDF</a>
+    <br><br>
+    <a href="/">⬅️ Back to Home</a>
+  </div>
+</body>
+</html>
